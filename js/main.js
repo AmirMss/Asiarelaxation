@@ -1,3 +1,14 @@
+// ===== Hero Slideshow =====
+const slides = document.querySelectorAll('.hero-slide');
+if (slides.length > 1) {
+  let current = 0;
+  setInterval(() => {
+    slides[current].classList.remove('active');
+    current = (current + 1) % slides.length;
+    slides[current].classList.add('active');
+  }, 4000);
+}
+
 // ===== Mobile Navigation Toggle =====
 const navToggle = document.querySelector('.nav-toggle');
 const mainNav = document.getElementById('main-nav');
@@ -72,6 +83,16 @@ if (contactForm) {
       valid = false;
     }
 
+    const captchaResponse = grecaptcha.getResponse();
+    if (!captchaResponse) {
+      const captchaError = document.getElementById('captcha-error');
+      if (captchaError) {
+        captchaError.textContent = 'Veuillez confirmer que vous n\'êtes pas un robot.';
+        captchaError.style.display = 'block';
+      }
+      valid = false;
+    }
+
     if (!valid) {
       e.preventDefault();
     }
@@ -89,13 +110,49 @@ if (contactForm) {
   }
 }
 
+// ===== Salon Carousel =====
+const track = document.querySelector('.carousel-track');
+if (track) {
+  const slides = track.querySelectorAll('.carousel-slide');
+  const dotsContainer = document.querySelector('.carousel-dots');
+  let index = 0;
+
+  // Créer les dots
+  slides.forEach((_, i) => {
+    const dot = document.createElement('button');
+    dot.classList.add('carousel-dot');
+    if (i === 0) dot.classList.add('active');
+    dot.addEventListener('click', () => goTo(i));
+    dotsContainer.appendChild(dot);
+  });
+
+  function goTo(n) {
+    index = (n + slides.length) % slides.length;
+    track.style.transform = `translateX(-${index * 100}%)`;
+    dotsContainer.querySelectorAll('.carousel-dot').forEach((d, i) => {
+      d.classList.toggle('active', i === index);
+    });
+  }
+
+  document.querySelector('.carousel-btn--prev').addEventListener('click', () => goTo(index - 1));
+  document.querySelector('.carousel-btn--next').addEventListener('click', () => goTo(index + 1));
+
+  // Swipe tactile
+  let startX = 0;
+  track.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, { passive: true });
+  track.addEventListener('touchend', e => {
+    const diff = startX - e.changedTouches[0].clientX;
+    if (Math.abs(diff) > 50) goTo(diff > 0 ? index + 1 : index - 1);
+  });
+}
+
 // ===== Google Maps Consent Wrapper =====
 const mapConsent = document.getElementById('map-consent');
 if (mapConsent) {
   mapConsent.addEventListener('click', () => {
     const wrapper = document.getElementById('map-wrapper');
     const iframe = document.createElement('iframe');
-    iframe.src = 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2639.5!2d7.74!3d48.58!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s2+Rue+Fr%C3%A9d%C3%A9ric+Vl%C3%A8s%2C+67000+Strasbourg!5e0!3m2!1sfr!2sfr';
+    iframe.src = 'https://maps.google.com/maps?q=2+rue+Fr%C3%A9d%C3%A9ric+Vl%C3%A8s,+67000+Strasbourg,+France&output=embed';
     iframe.width = '100%';
     iframe.height = '400';
     iframe.style.border = '0';

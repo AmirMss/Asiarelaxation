@@ -5,9 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Centre de massage à Strasbourg : Asia Relaxation</title>
   <meta name="description" content="Asia Relaxation, salon de massage thaïlandais à Strasbourg. Massages traditionnels, huiles chaudes, Lomi Lomi, massage en couple. Masseuses certifiées Wat Po Bangkok.">
-  <meta property="og:title" content="Asia Relaxation - Salon de massage à Strasbourg">
-  <meta property="og:description" content="Détendez-vous et ressourcez-vous au pays du sourire. Massages thaïlandais traditionnels à Strasbourg.">
+  <link rel="canonical" href="https://asiarelaxation.fr/">
+  <meta property="og:title" content="Salon de massage thaïlandais à Strasbourg — Asia Relaxation">
+  <meta property="og:description" content="Détendez-vous au salon de massage Asia Relaxation à Strasbourg. Massages thaïlandais traditionnels, huiles chaudes, Lomi Lomi, massage en couple. Masseuses certifiées Wat Po Bangkok.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://asiarelaxation.fr/">
+  <meta property="og:image" content="https://asiarelaxation.fr/images/fond.jpg">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Asia Relaxation">
+  <meta name="robots" content="index, follow">
   <link rel="stylesheet" href="css/style.css">
   <script type="application/ld+json">
   {
@@ -59,18 +65,27 @@
           <li><a href="massage-huiles-chaudes.html">Huiles chaudes</a></li>
           <li><a href="massage-lomi-lomi.html">Lomi Lomi</a></li>
           <li><a href="massage-4-mains.html">Massage 4 mains</a></li>
+          <li><a href="tarifs.html">Tarifs</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
+      <div class="lang-switcher">
+        <span class="lang-active">FR</span>
+        <span class="lang-divider">|</span>
+        <a href="en/index.html">EN</a>
+      </div>
     </div>
   </header>
 
   <!-- HERO -->
-  <section class="hero">
+  <section class="hero" id="hero">
+    <div class="hero-slide active" style="background-image: url('images/fond.jpg');"></div>
+    <div class="hero-slide" style="background-image: url('images/fond2.jpg');"></div>
+    <div class="hero-slide" style="background-image: url('images/fond3.jpg');"></div>
     <div class="hero-content">
       <div class="decorative-line"></div>
       <h1>Détendez-vous et ressourcez-vous au « pays du sourire »</h1>
-      <p>Nao et Pla, deux masseuses professionnelles certifiées de l'école Wat Po de Bangkok, vous accueillent dans leur salon de massage thaïlandais au cœur de Strasbourg. Nous utilisons des huiles neutres sans parabènes et sans allergènes.</p>
+      <p>Nos masseuses certifiées de la prestigieuse école Wat Po de Bangkok vous invitent à un voyage sensoriel au cœur de Strasbourg. Laissez-vous porter par des soins authentiques, réalisés avec des huiles neutres sans parabènes ni allergènes, pour un bien-être complet du corps et de l'esprit.</p>
       <a href="contact.html" class="btn btn--primary">Contactez-nous</a>
     </div>
   </section>
@@ -82,9 +97,7 @@
       <div class="services-grid">
 
         <a href="massages.html" class="service-card">
-          <div class="service-card-img" style="background-image: url('images/card-massages.jpg');">
-            <span>Massage du dos</span>
-          </div>
+          <div class="service-card-img" style="background-image: url('images/card-massages.png');"></div>
           <div class="service-card-body">
             <h3>Massage du dos</h3>
             <p>Massages du dos, des jambes, des pieds, du visage et de la tête. Séances de 30 minutes.</p>
@@ -93,9 +106,7 @@
         </a>
 
         <a href="massage-huiles-chaudes.html" class="service-card">
-          <div class="service-card-img" style="background-image: url('images/card-huiles-chaudes.jpg');">
-            <span>Massage huiles chaudes</span>
-          </div>
+          <div class="service-card-img" style="background-image: url('images/card-huiles-chaudes.png');"></div>
           <div class="service-card-body">
             <h3>Massage huiles chaudes</h3>
             <p>Massage thaï relaxant aux huiles chaudes. Combinaison de techniques traditionnelles et d'huiles essentielles.</p>
@@ -104,9 +115,7 @@
         </a>
 
         <a href="massage-lomi-lomi.html" class="service-card">
-          <div class="service-card-img" style="background-image: url('images/card-lomi-lomi.jpg');">
-            <span>Massage Lomi Lomi</span>
-          </div>
+          <div class="service-card-img" style="background-image: url('images/card-lomi-lomi.png');"></div>
           <div class="service-card-body">
             <h3>Massage Lomi Lomi</h3>
             <p>Massage des tissus profonds. Étirements, acupression et pétrissages pour retrouver l'équilibre.</p>
@@ -115,9 +124,7 @@
         </a>
 
         <a href="massage-4-mains.html" class="service-card">
-          <div class="service-card-img" style="background-image: url('images/card-4-mains.jpg');">
-            <span>Massage en couple / 4 mains</span>
-          </div>
+          <div class="service-card-img" style="background-image: url('images/card-4-mains.png');"></div>
           <div class="service-card-body">
             <h3>Massage en couple / 4 mains</h3>
             <p>Un moment de partage, de confiance et d'éveil sensoriel à deux.</p>
@@ -125,6 +132,32 @@
           </div>
         </a>
 
+      </div>
+    </div>
+  </section>
+
+  <!-- CAROUSEL SALON -->
+  <section class="section salon-carousel-section">
+    <div class="container">
+      <h2 class="section-title">Notre salon</h2>
+      <div class="carousel">
+        <button class="carousel-btn carousel-btn--prev" aria-label="Image précédente">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="24" height="24"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <div class="carousel-track-wrapper">
+          <div class="carousel-track">
+            <div class="carousel-slide"><img src="images/salon-3.jpg" alt="Salon Asia Relaxation - photo 3" loading="lazy"></div>
+            <div class="carousel-slide"><img src="images/salon-1.jpg" alt="Salon Asia Relaxation - photo 1" loading="lazy"></div>
+            <div class="carousel-slide"><img src="images/salon-2.jpg" alt="Salon Asia Relaxation - photo 2" loading="lazy"></div>
+            <div class="carousel-slide"><img src="images/salon-4.jpg" alt="Salon Asia Relaxation - photo 4" loading="lazy"></div>
+            <div class="carousel-slide"><img src="images/salon-5.jpg" alt="Salon Asia Relaxation - photo 5" loading="lazy"></div>
+            <div class="carousel-slide"><img src="images/salon-6.jpg" alt="Salon Asia Relaxation - photo 6" loading="lazy"></div>
+          </div>
+        </div>
+        <button class="carousel-btn carousel-btn--next" aria-label="Image suivante">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="24" height="24"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+        <div class="carousel-dots"></div>
       </div>
     </div>
   </section>

@@ -3,9 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact - Asia Relaxation | Salon de massage à Strasbourg</title>
-  <meta name="description" content="Contactez Asia Relaxation à Strasbourg. 2 rue Frédéric Vlès, 67000 Strasbourg. Tél : 09 73 15 98 65. Ouvert du lundi au samedi.">
+  <title>Contact & Réservation — Asia Relaxation Strasbourg | 09 73 15 98 65</title>
+  <meta name="description" content="Contactez Asia Relaxation à Strasbourg. 2 rue Frédéric Vlès, 67000 Strasbourg. Tél : 09 73 15 98 65. Ouvert lundi-vendredi 9h-19h, samedi 9h-17h.">
+  <link rel="canonical" href="https://asiarelaxation.fr/contact.html">
+  <meta property="og:title" content="Contact & Réservation — Asia Relaxation Strasbourg">
+  <meta property="og:description" content="Contactez le salon Asia Relaxation à Strasbourg. 2 rue Frédéric Vlès, 67000 Strasbourg. Tél : 09 73 15 98 65.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://asiarelaxation.fr/contact.html">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="robots" content="index, follow">
   <link rel="stylesheet" href="css/style.css">
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
 </head>
 <body>
 
@@ -23,14 +31,23 @@
           <li><a href="massage-huiles-chaudes.html">Huiles chaudes</a></li>
           <li><a href="massage-lomi-lomi.html">Lomi Lomi</a></li>
           <li><a href="massage-4-mains.html">Massage 4 mains</a></li>
+          <li><a href="tarifs.html">Tarifs</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
+      <div class="lang-switcher">
+        <span class="lang-active">FR</span>
+        <span class="lang-divider">|</span>
+        <a href="en/contact.html">EN</a>
+      </div>
     </div>
   </header>
 
   <!-- PAGE BANNER -->
   <section class="page-banner">
+    <div class="hero-slide active" style="background-image: url('images/fond3.jpg');"></div>
+    <div class="hero-slide" style="background-image: url('images/fond.jpg');"></div>
+    <div class="hero-slide" style="background-image: url('images/fond2.jpg');"></div>
     <div class="container">
       <h1>Contactez-nous</h1>
       <p>Nous sommes à votre écoute</p>
@@ -66,7 +83,7 @@
           </div>
           <div>
             <strong>Horaires</strong>
-            <span>Lun-Ven 9h-19h &middot; Sam 9h-17h</span>
+            <span>Lundi - Vendredi 9h-19h<br>Samedi 9h-17h</span>
           </div>
         </div>
       </div>
@@ -113,6 +130,11 @@
               <input type="checkbox" id="rgpd" name="rgpd" required>
               <label for="rgpd">J'accepte que mes données soient traitées conformément à la <a href="mentions-legales.html">politique de confidentialité</a>. Données conservées 2 ans max. <span class="required">*</span></label>
               <div class="form-error"></div>
+            </div>
+
+            <div class="captcha-group">
+              <div class="g-recaptcha" data-sitekey="6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI"></div>
+              <div class="form-error" id="captcha-error"></div>
             </div>
 
             <button type="submit" class="btn btn--primary btn--full">
